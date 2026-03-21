@@ -1,23 +1,23 @@
 # Análise de Editais e Licitações
 
-## Project Overview
+## Visão Geral do Projeto
 Sistema de análise de licitações, editais e publicações de serviços utilizando inteligência artificial para análise automatizada de variáveis e otimização de resultados.
 
-## Tech Stack
-- Language: Python 3.11+
-- Primary language for docs/comments: Portuguese (Brazilian)
+## Stack Tecnológica
+- Linguagem: Python 3.11+
+- Idioma principal para documentação e comentários: Português (Brasil)
 
-## Development Guidelines
-- All code and comments should be in Portuguese when possible
-- Follow PEP 8 for Python code style
-- Use type hints for function signatures
-- Write tests for new functionality
+## Diretrizes de Desenvolvimento
+- Todo código e comentários devem ser escritos em português
+- Seguir PEP 8 para estilo de código Python
+- Usar type hints nas assinaturas de funções
+- Escrever testes para novas funcionalidades
 
-## Project Structure
+## Estrutura do Projeto
 ```
-├── CLAUDE.md          # Project configuration for Claude Code
-├── README.md          # Project documentation
-├── src/               # Source code
-├── tests/             # Test files
-└── requirements.txt   # Python dependencies
+├── CLAUDE.md          # Configuração do projeto para Claude Code
+├── README.md          # Documentação do projeto
+├── src/               # Código fonte
+├── tests/             # Arquivos de teste
+└── requirements.txt   # Dependências Python
 ```
